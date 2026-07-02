@@ -1,0 +1,63 @@
+section{
+    display: grid;
+    place-content: center;
+    height: 100vh;
+    gap: 20px;
+}
+div{
+    font-size: 64px;
+    width: 150px;
+    height: 150px;
+    display: grid;
+    place-content: center;
+    /* transition-duration:1s ; */
+    
+}
+div:nth-child(1){
+    background-color: lightcoral;
+    /* transform: translate(50%,-20%); */
+    animation-name: linear;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+/* linear is name that you can change */
+@keyframes linear {
+   0%{
+    transform: translateX(50%);
+   }
+   25%{
+    transform: translateY(50%);
+   }
+   50%{
+    transform: translateY(-50%);
+   }
+   75%{
+    transform: translateX(-50%);
+   }
+   100%{
+    transform: translateX(50%);
+   }
+}
+div:nth-child(2){
+    background-color: lightblue;
+    transform: rotateY(45deg);
+    animation-name: cicle;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-delay: 5s;
+}
+/* linear is name that you can change */
+@keyframes cicle {
+    from{
+        transform: rotateX(145deg);
+    }to{
+        transform: rotateY(145deg);
+    }
+}
+div:nth-child(3){
+    background-color: lightgreen;
+    transition-duration:1s ;
+}
+div:nth-child(3):hover{
+    transform: scale(1.5);
+}
